@@ -1,0 +1,10 @@
+{
+  "name": "@switcher/mapping",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "src/autoMap.ts",
+  "files": ["src"],
+  "dependencies": {
+    "@switcher/types": "workspace:*"
+  }
+}
